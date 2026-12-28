@@ -1,0 +1,69 @@
+.not-found-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--background);
+}
+
+.not-found-content {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+}
+
+.not-found-code {
+  display: block;
+  color: #635bff;
+  font-size: clamp(90px, 18vw, 150px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -8px;
+}
+
+.not-found-icon {
+  margin: 18px 0;
+  font-size: 42px;
+}
+
+.not-found-content h1 {
+  margin-bottom: 12px;
+  color: var(--text-primary);
+  font-size: 28px;
+}
+
+.not-found-content p {
+  margin-bottom: 28px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.not-found-button {
+  display: block;
+  width: 100%;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #635bff;
+  color: white;
+  font-weight: 600;
+}
+
+.not-found-button:hover {
+  background: #5046e5;
+  transform: translateY(-1px);
+}
+
+.not-found-home {
+  margin-top: 16px;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.not-found-home:hover {
+  color: #635bff;
+}

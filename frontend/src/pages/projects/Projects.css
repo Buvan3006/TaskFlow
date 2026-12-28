@@ -1,0 +1,476 @@
+
+.projects-page {
+  width: 100%;
+  padding: 8px 4px 30px;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.projects-eyebrow {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.projects-header h1 {
+  font-size: 30px;
+  margin: 4px 0;
+}
+
+.projects-header p,
+.project-modal-header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.project-create-btn,
+.projects-empty button,
+.project-save-btn {
+  background: var(--primary);
+  color: white;
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 17px;
+  font-weight: 650;
+}
+
+.project-create-btn:hover,
+.projects-empty button:hover,
+.project-save-btn:hover {
+  background: var(--primary-dark);
+}
+
+.project-create-btn span {
+  font-size: 18px;
+  margin-right: 5px;
+}
+
+.project-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.project-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.stat-icon.purple { color: #635bff; background: #eeedff; }
+.stat-icon.green { color: #16a34a; background: #eaf8ef; }
+.stat-icon.blue { color: #2563eb; background: #eaf1ff; }
+.stat-icon.orange { color: #ea850c; background: #fff4e5; }
+
+.project-stat-card p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.project-stat-card h2 {
+  font-size: 23px;
+}
+
+.projects-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.project-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(380px, 100%);
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 9px;
+}
+
+.project-search span {
+  color: var(--text-secondary);
+  font-size: 22px;
+}
+
+.project-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  padding: 11px 0;
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.projects-toolbar select,
+.project-status-control select {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text-primary);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.project-card {
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.project-card-accent {
+  height: 5px;
+}
+
+.project-card-content {
+  padding: 19px;
+}
+
+.project-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.project-color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.project-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.project-status.active {
+  color: #15803d;
+  background: #eaf8ef;
+}
+
+.project-status.completed {
+  color: #2563eb;
+  background: #eaf1ff;
+}
+
+.project-status.on_hold {
+  color: #b45309;
+  background: #fff4e5;
+}
+
+.project-card h3 {
+  font-size: 17px;
+  margin-bottom: 7px;
+  overflow-wrap: anywhere;
+}
+
+.project-description {
+  min-height: 43px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.project-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 17px;
+  margin-top: 15px;
+  border-top: 1px solid var(--border);
+}
+
+.project-card-footer > span {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.project-date-icon {
+  margin-right: 5px;
+}
+
+.project-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.project-actions button {
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.project-actions .delete-project-btn {
+  color: var(--danger);
+}
+
+.project-status-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.project-status-control label {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.project-status-control select {
+  padding: 6px 8px;
+  font-size: 11px;
+}
+
+.projects-empty {
+  padding: 65px 20px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.empty-project-icon {
+  font-size: 36px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.projects-empty h3 {
+  font-size: 18px;
+}
+
+.projects-empty p {
+  color: var(--text-secondary);
+  margin: 7px 0 18px;
+  font-size: 13px;
+}
+
+.project-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(15, 23, 42, .55);
+  overflow-y: auto;
+}
+
+.project-modal {
+  width: min(100%, 510px);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .2);
+}
+
+.project-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.project-modal-header h2 {
+  font-size: 21px;
+  margin-bottom: 4px;
+}
+
+.modal-close {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--background);
+  color: var(--text-primary);
+  font-size: 23px;
+}
+
+.project-modal form > label,
+.project-form-row label {
+  display: block;
+  margin: 14px 0 6px;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+.project-modal input:not([type="color"]),
+.project-modal textarea,
+.project-modal select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text-primary);
+  outline: none;
+}
+
+.project-modal input:focus,
+.project-modal textarea:focus,
+.project-modal select:focus {
+  border-color: var(--primary);
+}
+
+.project-modal textarea {
+  resize: vertical;
+}
+
+.project-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.project-form-row label {
+  margin-top: 14px;
+}
+
+.project-color-input {
+  width: 48px;
+  height: 35px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.project-form-error {
+  margin-top: 12px;
+  color: var(--danger);
+  font-size: 12px;
+}
+
+.project-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.project-cancel-btn {
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text-primary);
+}
+
+@media (max-width: 1100px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .projects-header h1 {
+    font-size: 25px;
+  }
+
+  .project-create-btn {
+    width: 100%;
+  }
+
+  .projects-toolbar {
+    flex-direction: column;
+  }
+
+  .project-search {
+    width: 100%;
+  }
+
+  .projects-toolbar select {
+    width: 100%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-stats {
+    gap: 10px;
+  }
+
+  .project-stat-card {
+    padding: 13px;
+    gap: 9px;
+  }
+
+  .stat-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .project-stat-card p {
+    font-size: 10px;
+  }
+
+  .project-stat-card h2 {
+    font-size: 19px;
+  }
+
+  .project-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
